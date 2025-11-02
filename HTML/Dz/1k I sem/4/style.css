@@ -1,0 +1,20 @@
+body {
+    font-size: 12pt;
+    font-family: Arial, Helvetica, sans-serif;
+}
+table {
+    width: 30%;
+    margin: auto;
+    background-color: rgb(223, 223, 223);
+    text-align: center;
+    border-collapse: collapse;
+}
+td {
+    width: 10%;
+    height: 40px;
+    border: 1px solid black;
+}
+tbody {
+    border: 2px solid rgb(0, 0, 0);
+    margin: auto;
+}

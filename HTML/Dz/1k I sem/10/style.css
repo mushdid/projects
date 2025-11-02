@@ -1,0 +1,33 @@
+body {
+    font: sans-serif;
+    font-size: 24pt;
+    color: darkblue;
+}
+ul {
+    list-style: none;
+}
+.main-menu {
+    display: flex;
+    justify-content: center;
+    height: 200px;
+}
+.main-menu li {
+    margin: 20px;
+    width: 100%;
+}
+.sub-menu li {
+    padding: 10px;
+    margin: 5px;
+}
+.sub-menu {
+    display: none;
+    border: 1px solid darkgreen;
+    background-color: beige;
+    border-radius: 30px;
+}
+.main-menu li:hover>.sub-menu {
+    display: block;
+}
+img {
+    width: 100px;
+}

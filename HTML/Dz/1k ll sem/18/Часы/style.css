@@ -1,0 +1,66 @@
+.fon {
+    position: absolute;
+    background-image: url(./img/clocks.png);
+    background-repeat: no-repeat;
+    width: 500px;
+    height: 700px;
+    background-size: 100%;
+}
+.gear1 {
+    position: absolute;
+    left: 240px;
+    top: 200px;
+    background-image: url(./img/g1.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    width: 40px;
+    height: 40px;
+
+    animation-name: gear1;
+    animation-iteration-count: infinite;
+    animation-duration: 1000s;
+    animation-timing-function: none;
+}
+.gear2 {
+    position: absolute;
+    left: 275px;
+    top: 195px;
+    rotate: -15deg;
+    background-image: url(./img/g2.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    width: 25px;
+    height: 25px;
+
+    animation-name: gear2;
+    animation-iteration-count: infinite;
+    animation-duration: 1000s;
+}
+.ma {
+    position: absolute;
+    background-image: url(./img/ma.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 60px;
+    height: 550px;
+    left: 230px;
+    top: -6px;
+
+
+    animation-name: ma;
+    animation-iteration-count: infinite;
+    animation-duration: 6s;
+}
+@keyframes gear1 {
+    from{rotate: 0turn; animation-timing-function: none;}
+    to{rotate: 1000turn; animation-timing-function: none;}
+}
+@keyframes gear2 {
+    from{rotate: -15deg; animation-timing-function: none;}
+    to{rotate: -1570turn; animation-timing-function: none;}
+}
+@keyframes ma {
+    from{rotate: 15deg;}
+    50%{rotate: -15deg;}
+    to{rotate: 15deg;}
+}

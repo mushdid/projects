@@ -1,0 +1,78 @@
+body {
+    margin: 0px;
+}
+.fon {
+    width: 100%;
+    height: 100%;
+    background-image: url(./img/fon.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+
+@keyframes ship {
+    from{top: 600px; left: -300px; width: 300px; height: 300px;}
+    to{top: 620px; left: 500px; width: 350px; height: 350px;}
+}
+
+@keyframes clouds {
+    from{left: -300px;}
+    50%{left: 1200px;}
+    to{left: -300px;}
+}
+
+@keyframes seagul {
+    from{top: 600px; left: -100px; transform: none; width: 0px; height: 0px; animation-timing-function: ease-in;}
+    40%{top: 500px; left: 800px; transform: rotate(-0.1turn); animation-timing-function: none;}
+    70%{top: 300px; left: 1100px; transform: rotate(0.1turn); animation-timing-function: none;}
+    to{top: 340px;left: 1600px; transform: none; width: 100px; height: 100px; animation-timing-function: ease-out;}
+}
+
+
+.ship {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background-image: url(./img/jacht.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+
+    top: 650px;
+    left: 500px;
+
+    
+    animation-name: ship;
+    animation-duration: 10s;
+    animation-timing-function: ease-out;
+}
+.clouds {
+    position: absolute;
+    background-image: url(./img/clouds.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 30%;
+    height: 30%;
+
+    top: 0px;
+
+
+    animation-name: clouds;
+    animation-duration: 50s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+.seagul {
+    position: absolute;
+    background-image: url(./img/seagull.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+
+    top: 340px;
+    left: 1600px;
+
+
+    animation-name: seagul;
+    animation-duration: 3s;
+}

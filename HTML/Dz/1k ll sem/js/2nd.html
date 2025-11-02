@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Таблица умножения</title>
+    </style>
+</head>
+<body>
+    <div class="multiplication-container">
+        <div class="multiplication-header">
+            <h1>Таблица умножения</h1>
+        </div>
+        <table class="multiplication-table" id="multiplication-table">
+            <thead>
+                <tr>
+                    <th>×</th>
+                </tr>
+            </thead>
+            <tbody id="multiplication-body">
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        function generateMultiplicationTable() {
+            const tableBody = document.getElementById('multiplication-body');
+            const tableHead = document.querySelector('.multiplication-table thead tr');
+
+            tableBody.innerHTML = '';
+
+            for (let i = 1; i <= 10; i++) {
+                const th = document.createElement('th');
+                th.textContent = i;
+                tableHead.appendChild(th);
+            }
+
+            for (let i = 1; i <= 10; i++) {
+                const row = document.createElement('tr');
+
+                if (i % 2 === 0) {
+                    row.classList.add('even-row');
+                } else {
+                    row.classList.add('odd-row');
+                }
+
+                const headerCell = document.createElement('td');
+                headerCell.textContent = i;
+                headerCell.classList.add('header-cell');
+                row.appendChild(headerCell);
+
+                for (let j = 1; j <= 10; j++) {
+                    const cell = document.createElement('td');
+                    const result = i * j;
+                    cell.textContent = result;
+
+                    if (i === j) {
+                        cell.classList.add('diagonal');
+                    }
+                    
+                    row.appendChild(cell);
+                }
+                
+                tableBody.appendChild(row);
+            }
+        }
+
+        generateMultiplicationTable();
+    </script>
+</body>
+</html>

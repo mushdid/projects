@@ -1,0 +1,109 @@
+body {
+    font-family: Tahoma, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.index-grid {
+    display: grid;
+    grid-template-areas:
+        "header"
+        "catalog-grid"
+        "footer";
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto 1fr;
+    gap: 10px;
+    height: 100vh;
+}
+.catalog-grid {
+    display: grid;
+    grid-area: catalog-grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+        "filter sort sort"
+        "filter good good1"
+        "filter good2 good3"
+        "filter good4 good5"
+        "good6 good7 good8";
+        gap: 10px;
+        height: 80vh;
+}
+header {
+    grid-area: header;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+footer {
+    grid-area: footer;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.filter {
+    grid-area: filter;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.sort {
+    grid-area: sort;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.good {
+    grid-area: good;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.good1 {
+    grid-area: good1;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.good2 {
+    grid-area: good2;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.good3 {
+    grid-area: good3;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.good4 {
+    grid-area: good4;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.good5 {
+    grid-area: good5;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.good6 {
+    grid-area: good6;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.good7 {
+    grid-area: good7;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.good8 {
+    grid-area: good8;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}

@@ -1,0 +1,85 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин подарков</title>
+    <link rel="stylesheet" type="text/css" href="./style.css">
+</head>
+<body>
+
+    <div class="burger-menu">
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+    </div>
+
+    <div class="mobile-menu">
+        <ul class="menu">
+            <li><a href="#">Билеты, отели, туры</a></li>
+            <li><a href="#">Одежда и обувь</a></li>
+            <li><a href="#">Электроника</a></li>
+            <li><a href="#">Дом и сад</a></li>
+            <li><a href="#">Детские товары</a></li>
+            <li><a href="#">Акции</a></li>
+            <li><a href="#">Premium</a></li>
+            <li><a href="#">Подарочные сертификаты</a></li>
+        </ul>
+    </div>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="#">Билеты, отели, туры</a></li>
+            <li><a href="#">Одежда и обувь</a></li>
+            <li><a href="#">Электроника</a></li>
+            <li><a href="#">Дом и сад</a></li>
+            <li><a href="#">Детские товары</a></li>
+            <li><a href="#">Акции</a></li>
+            <li><a href="#">Premium</a></li>
+            <li><a href="#">Подарочные сертификаты</a></li>
+        </ul>
+    </nav>
+
+    <h1>Популярные категории</h1>
+    <div class="products-grid">
+        <div class="product-card">
+            <div class="product-image"></div>
+            <div class="product-info">
+                <div class="product-title">ПОДАРОЧНЫЕ КОРОБКИ</div>
+                <div class="product-price">от 500 руб.</div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image"></div>
+            <div class="product-info">
+                <div class="product-title">ГИРЛЯНДЫ</div>
+                <div class="product-price">от 300 руб.</div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image"></div>
+            <div class="product-info">
+                <div class="product-title">ВЕЧЕРНИЙ ОБРАЗ ДЛЯ НЕЁ</div>
+                <div class="product-price">от 2500 руб.</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.querySelector('.burger-menu').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.querySelector('.mobile-menu').classList.toggle('active');
+            document.body.classList.toggle('menu-open');
+        });
+
+        document.querySelectorAll('.mobile-menu a').forEach(item => {
+            item.addEventListener('click', function() {
+                document.querySelector('.burger-menu').classList.remove('active');
+                document.querySelector('.mobile-menu').classList.remove('active');
+                document.body.classList.remove('menu-open');
+            });
+        });
+    </script>
+</body>
+</html>

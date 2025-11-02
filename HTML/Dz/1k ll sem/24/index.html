@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./style.css">
+    <title>Книжный магазин - Новинки</title>
+</head>
+<body>
+    <div class="slider-container">
+        <h1 class="slider-title">Новинки книжного магазина</h1>
+        
+        <div class="slider">
+            <button class="slider-btn prev" onclick="moveSlide(-1)">❮</button>
+            <button class="slider-btn next" onclick="moveSlide(1)">❯</button>
+            
+            <div class="slides-container" id="slidesContainer">
+                <div class="slide">
+                    <img src="./img/1.jpg" class="book-cover">
+                    <div class="book-info">
+                        <div class="book-genre">Фэнтези</div>
+                        <div class="book-author">Дж. Р. Р. Толкин</div>
+                        <div class="book-price">899 ₽</div>
+                    </div>
+                </div>
+                
+                <div class="slide">
+                    <img src="./img/2.jpeg" class="book-cover">
+                    <div class="book-info">
+                        <div class="book-genre">Фантастика</div>
+                        <div class="book-author">Фрэнк Герберт</div>
+                        <div class="book-price">950 ₽</div>
+                    </div>
+                </div>
+                
+                <div class="slide">
+                    <img src="./img/3.jpg" class="book-cover">
+                    <div class="book-info">
+                        <div class="book-genre">Классика</div>
+                        <div class="book-author">Харпер Ли</div>
+                        <div class="book-price">650 ₽</div>
+                    </div>
+                </div>
+                
+                <div class="slide">
+                    <img src="./img/4.jpg" class="book-cover">
+                    <div class="book-info">
+                        <div class="book-genre">Роман</div>
+                        <div class="book-author">Джордж Оруэлл</div>
+                        <div class="book-price">720 ₽</div>
+                    </div>
+                </div>
+                
+                <div class="slide">
+                    <img src="./img/5.jpg" class="book-cover">
+                    <div class="book-info">
+                        <div class="book-genre">Детектив</div>
+                        <div class="book-author">Агата Кристи</div>
+                        <div class="book-price">580 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        let currentPosition = 0;
+        const slidesContainer = document.getElementById('slidesContainer');
+        const slides = document.querySelectorAll('.slide');
+        const slideWidth = slides[0].offsetWidth + 20;
+        
+        function moveSlide(direction) {
+            const visibleSlides = Math.floor(slidesContainer.offsetWidth / slideWidth);
+            const maxPosition = slides.length - visibleSlides;
+            
+            currentPosition += direction;
+            
+            if (currentPosition < 0) {
+                currentPosition = 0;
+            } else if (currentPosition > maxPosition) {
+                currentPosition = maxPosition;
+            }
+            
+            slidesContainer.style.transform = `translateX(-${currentPosition * slideWidth}px)`;
+        }
+
+        // Адаптация при изменении размера окна
+        window.addEventListener('resize', function() {
+            const visibleSlides = Math.floor(slidesContainer.offsetWidth / slideWidth);
+            const maxPosition = slides.length - visibleSlides;
+            
+            if (currentPosition > maxPosition) {
+                currentPosition = maxPosition;
+                slidesContainer.style.transform = `translateX(-${currentPosition * slideWidth}px)`;
+            }
+        });
+    </script>
+</body>
+</html>

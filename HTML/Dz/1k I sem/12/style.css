@@ -1,0 +1,131 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+form {
+    display: inline-block;
+    margin: 10%;
+    text-align: center;
+    font-size: 14pt;
+    background-image: url(./img/fon.png);
+    background-color: beige;
+}
+label {
+    display: inline-block;
+}
+input {
+    width: 250px;
+    height: 250px;
+    opacity: 0;
+}
+
+
+.ch1 {
+    position: absolute;
+    left: 280px;
+}
+.ch2 {
+    position: absolute;
+    left: 500px;
+}
+.ch3 {
+    position: absolute;
+    left: 760px;
+}
+.ch4 {
+    position: absolute;
+    left: 1030px;
+}
+.ch5 {
+    position: absolute;
+    left: 1340px;
+}
+
+
+
+
+.ch1::before{
+    content: url(./img/pod.png);
+    position: absolute;
+    top: 20px;
+    left: -80px;
+    transition: top 0.2s ease-in-out;
+}
+.ch2::before{
+    content: url(./img/pod.png);
+    position: absolute;
+    top: 20px;
+    left: -35px;
+    transition: top 0.2s ease-in-out;
+}
+.ch3::before{
+    content: url(./img/pod.png);
+    position: absolute;
+    top: 20px;
+    left: -35px;
+    transition: top 0.2s ease-in-out;
+}
+.ch4::before{
+    content: url(./img/pod.png);
+    position: absolute;
+    top: 20px;
+    left: -45px;
+    transition: top 0.2s ease-in-out;
+}
+.ch5::before{
+    content: url(./img/pod.png);
+    position: absolute;
+    top: 20px;
+    left: -90px;
+    transition: top 0.2s ease-in-out;
+}
+
+
+
+
+.ch1:hover::before{
+    position: absolute;
+    top: 0px;
+}
+.ch2:hover::before{
+    position: absolute;
+    top: 0px;
+
+}
+.ch3:hover::before{
+    position: absolute;
+    top: 0px;
+
+}
+.ch4:hover::before{
+    position: absolute;
+    top: 0px;
+
+}
+.ch5:hover::before{
+    position: absolute;
+    top: 0px;
+
+}
+
+
+
+input[id=ch1]:checked ~ .ch1::before {
+    position: absolute;
+    top: -300px
+}
+input[id=ch2]:checked ~ .ch2::before {
+    position: absolute;
+    top: -300px
+}
+input[id=ch3]:checked ~ .ch3::before {
+    position: absolute;
+    top: -300px
+}
+input[id=ch4]:checked ~ .ch4::before {
+    position: absolute;
+    top: -300px
+}
+input[id=ch5]:checked ~ .ch5::before {
+    position: absolute;
+    top: -300px
+}

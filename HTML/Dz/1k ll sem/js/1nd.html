@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Календарь</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .today {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="calendar-container">
+        <div class="calendar-header">
+            <h1 id="month-year"></h1>
+        </div>
+        <table class="calendar" id="calendar">
+            <thead>
+                <tr>
+                    <th>Пн</th>
+                    <th>Вт</th>
+                    <th>Ср</th>
+                    <th>Чт</th>
+                    <th>Пт</th>
+                    <th>Сб</th>
+                    <th>Вс</th>
+                </tr>
+            </thead>
+            <tbody id="calendar-body">
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        function generateCalendar() {
+            const now = new Date();
+            const year = now.getFullYear();
+            const month = now.getMonth();
+            const today = now.getDate();
+
+            const monthNames = [
+                'Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь',
+                'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'
+            ];
+            document.getElementById('month-year').textContent = 
+                `${monthNames[month]} ${year}`;
+
+            const firstDay = new Date(year, month, 1);
+            const lastDay = new Date(year, month + 1, 0);
+            
+            let firstDayOfWeek = firstDay.getDay();
+            if (firstDayOfWeek === 0) firstDayOfWeek = 6;
+            else firstDayOfWeek -= 1;
+            
+            const daysInMonth = lastDay.getDate();
+            const calendarBody = document.getElementById('calendar-body');
+            calendarBody.innerHTML = '';
+            
+            let date = 1;
+            let isFinished = false;
+            
+            while (!isFinished) {
+                const row = document.createElement('tr');
+                
+                for (let i = 0; i < 7; i++) {
+                    const cell = document.createElement('td');
+                    
+                    if (date > daysInMonth) {
+                        const nextMonthDate = date - daysInMonth;
+                        cell.textContent = nextMonthDate;
+                        cell.classList.add('other-month');
+                        isFinished = true;
+                    } else if (date === 1 && i < firstDayOfWeek) {
+                        const prevMonthLastDay = new Date(year, month, 0).getDate();
+                        cell.textContent = prevMonthLastDay - firstDayOfWeek + i + 1;
+                        cell.classList.add('other-month');
+                    } else {
+                        cell.textContent = date;
+
+                        if (date === today) {
+                            cell.classList.add('today');
+                        }
+
+                        const dayOfWeek = (i + 1) % 7;
+                        if (dayOfWeek === 0 || dayOfWeek === 6) {
+                            cell.classList.add('weekend');
+                        }
+                        
+                        date++;
+                    }
+                    
+                    row.appendChild(cell);
+                    
+                    if (date > daysInMonth && i === 6) {
+                        isFinished = true;
+                    }
+                }
+                
+                calendarBody.appendChild(row);
+            }
+        }
+        
+        generateCalendar();
+    </script>
+</body>
+</html>

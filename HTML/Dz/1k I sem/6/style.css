@@ -1,0 +1,24 @@
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: snow;
+    color: dimgray;
+}
+h2 {
+    color: cornflowerblue;
+    text-align: center;
+    border: 1px solid rgb(144, 144, 144);
+    background-color: lightgray;
+}
+div {
+    width: 1200px;
+    margin: auto;
+    margin-top: 100px;
+}
+legend {
+    text-align: center;
+}
+fieldset {
+    text-align: center;
+    background-color: lightgray;
+
+}

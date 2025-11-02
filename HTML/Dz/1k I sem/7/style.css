@@ -1,0 +1,39 @@
+body {
+    font-family: sans-serif;
+}
+.ramka1 {
+    background-color: #4f81bd;
+    border: 4px solid darkblue;
+    width: 40%;
+    margin: auto;
+    padding: 10px;
+}
+.ramka2 {
+    background-color: white;
+    border: 2px solid black;
+    padding: 10px;
+    width: 30%;
+}
+h3 {
+    margin: auto;
+    width: auto;
+}
+.mains {
+    width: 35%;
+    margin: auto;
+    display: block;
+    padding: 10px;
+    border: 1px solid gray;
+}
+.cell {
+    display: inline-block;
+    text-align: center;
+    width: 30%;
+    height: auto;
+}
+p {
+    text-align: center;
+}
+.pr {
+    text-align: left;
+}

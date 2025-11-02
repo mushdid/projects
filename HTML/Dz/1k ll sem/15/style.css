@@ -1,0 +1,43 @@
+.effect-1-1 {
+    position: absolute;
+    top: 115px;
+    left: 630px;
+    rotate: 2deg;
+    background-color: transparent;
+    height: 10px;
+    width: 500px;
+    box-shadow: inset 0px 0px 20px 5px;
+}
+.effect-1-2 {
+    position: absolute;
+    top: 115px;
+    left: 130px;
+    rotate: -2deg;
+    background-color: transparent;
+    height: 10px;
+    width: 500px;
+    box-shadow: inset 0px 0px 20px 5px;
+}
+.box {
+    background-color: lightblue;
+    width: 1000px;
+    height: 100px;
+    margin: auto;
+    margin-bottom: 100px;
+}
+.effect-1 {
+    text-align: center;
+}
+
+.effect-2 {
+    box-shadow: 0px 8px 10px -8px black;
+    text-align: center;
+}
+.effect-3 {
+    box-shadow: 0px 8px 10px -8px black, 0px -7px 10px -8px black, inset 0px 0px 20px -15px;
+    text-align: center;
+}
+.effect-4 {
+    box-shadow: 8px 0px 15px -10px black, -8px 0px 15px -10px black,  inset 0px 0px 20px -15px;
+    text-align: center;
+}

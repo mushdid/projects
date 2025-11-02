@@ -1,0 +1,48 @@
+body {
+    font-family: Tahoma, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.index-grid {
+    display: grid;
+    grid-template-areas: 
+        "header header"
+        "promo sidebar"
+        "blog sidebar"
+        "footer footer";
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto 1fr 1fr auto;
+    gap: 10px;
+    height: 100vh;
+}
+header {
+    grid-area: header;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+footer {
+    grid-area: footer;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.promo {
+    grid-area: promo;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.blog {
+    grid-area: blog;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}
+.sidebar {
+    grid-area: sidebar;
+    border: 1px dashed black;
+    padding: 20px;
+    text-align: center;
+}

@@ -1,0 +1,51 @@
+div {
+    display: inline-block;
+    width: 400px;
+    height: 300px;
+    border: 1px solid black;
+    margin: 5px;
+}
+.cont {
+    width: 830px;
+    height: 630px;
+}
+.im1 {
+    background-image: url(./images/Task1-5.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    filter: grayscale(100%);
+}
+.im2 {
+    background-image: url(./images/Task1-2.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    filter: blur(2px);
+}
+.im3 {
+    background-image: url(./images/Task1-3.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    filter: grayscale(60%);
+}
+.im4 {
+    background-image: url(./images/Task1-8.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    filter: contrast(200%) brightness(120%) drop-shadow(5px 5px 5px blue) drop-shadow(16px 16px 10px rgb(0, 255, 0));
+}
+.im1:hover {
+    filter: grayscale(0%);
+    transition-duration: 0.5s;
+}
+.im2:hover {
+    filter: blur(0px);
+    transition-duration: 0.5s;
+}
+.im3:hover {
+    filter: grayscale(200%);
+    transition-duration: 0.5s;
+}
+.im4:hover {
+    filter: contrast(600%) brightness(10%) drop-shadow(23px 7px 7px rgb(255, 0, 187)) drop-shadow(2px 66px 20px rgb(86, 161, 254));
+    transition-duration: 0.5s;
+}

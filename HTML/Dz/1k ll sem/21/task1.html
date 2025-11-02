@@ -1,0 +1,54 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+  <meta charset="utf-8">
+</head>
+
+<body>
+  <div>Пользователи:</div>
+  <ul class="my-list">
+    <li id="first">Федор</li>
+    <li>Вероника</li>
+  </ul>
+
+  <table id="myTable">
+    <tr>
+      <td>1</td>
+      <td>2</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>5</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>8</td>
+      <td>9</td>
+    </tr>
+  </table>
+
+  <script>
+    let secondListItem = document.querySelectorAll(".my-list li")[1];
+    console.log(secondListItem);
+
+    let table = document.getElementById("myTable");
+    for (let i = 0; i < table.rows.length; i++) {
+      let row = table.rows[i];
+      let cell = row.cells[i];
+      cell.style.backgroundColor = "yellow";
+    }
+
+    let elem = document.createElement("p");
+    elem.innerHTML = "Hello!!!";
+    elem.style.backgroundColor = "#112568";
+    elem.style.color = "white";
+    console.log(elem);
+    let parentElem = document.querySelector("div");
+    parentElem.appendChild(elem);
+  </script>
+</body>
+
+</html>
